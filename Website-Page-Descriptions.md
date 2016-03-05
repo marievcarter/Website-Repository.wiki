@@ -31,3 +31,11 @@ This page will probably be deleted.
 ## frontPage.css
 
 # JS FILES
+
+# FOLDERS
+
+## Images
+Contains the pictures for the sketches.html photo grid. There are two versions of many photos: small, icon version and larger display version.
+
+## Projects
+All files included on the projects.html page except for the thumbnail images.

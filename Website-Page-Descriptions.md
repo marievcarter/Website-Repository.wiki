@@ -1,5 +1,3 @@
-Welcome to the FirstRepository wiki!
-
 # HTML FILES
 
 ## index.html
